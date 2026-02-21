@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:SessionParameter xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="f35a149a-b2f4-46bc-ab10-d7d8510aa9c9">
+  <name>МОД_АдресМакетаНастроек</name>
+  <synonym>
+    <key>ru</key>
+    <value>МОД адрес макета настроек</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers/>
+  </type>
+</mdclass:SessionParameter>

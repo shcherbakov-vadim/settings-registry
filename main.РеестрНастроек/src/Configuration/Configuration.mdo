@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="bf952e3a-48c5-4300-9057-2b43e9e1604a">
+  <name>РеестрНастроек</name>
+  <synonym>
+    <key>ru</key>
+    <value>Реестр настроек</value>
+  </synonym>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:ConfigurationExtension">
+    <defaultRunMode>Checked</defaultRunMode>
+    <usePurposes>Checked</usePurposes>
+    <sessionModule>Extended</sessionModule>
+    <defaultLanguage>Checked</defaultLanguage>
+    <interfaceCompatibilityMode>Checked</interfaceCompatibilityMode>
+    <compatibilityMode>Checked</compatibilityMode>
+    <defaultStyle>Extended</defaultStyle>
+    <defaultRoles>Extended</defaultRoles>
+  </extension>
+  <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="27008a92-1376-4621-8d89-4e4d1fe63bc5"/>
+  <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="827ad9df-fe32-4ada-aea4-dcd064732f11"/>
+  <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="727cd6c1-b006-432e-b639-d6387d2373a0"/>
+  <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="6cd60edd-cd17-4a19-9adb-da7918db0acd"/>
+  <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="eca32b78-1faa-40c9-a8ab-08cb3556ecc3"/>
+  <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="2b79f2f2-fe03-45bd-a666-60faa2e07c8e"/>
+  <keepMappingToExtendedConfigurationObjectsByIDs>true</keepMappingToExtendedConfigurationObjectsByIDs>
+  <namePrefix>МОД_</namePrefix>
+  <configurationExtensionCompatibilityMode>8.3.14</configurationExtensionCompatibilityMode>
+  <configurationExtensionPurpose>AddOn</configurationExtensionPurpose>
+  <defaultRunMode>ManagedApplication</defaultRunMode>
+  <usePurposes>PersonalComputer</usePurposes>
+  <scriptVariant>Russian</scriptVariant>
+  <defaultRoles>Role.МОД_ОсновнаяРоль</defaultRoles>
+  <vendor>Щербаков Вадим</vendor>
+  <version>1.0.1.1</version>
+  <defaultLanguage>Language.Русский</defaultLanguage>
+  <copyright>
+    <key>ru</key>
+    <value>Copyright (c) 2024-2026, Щербаков Вадим, chtcherbakov.vadim@gmail.com</value>
+  </copyright>
+  <vendorInformationAddress>
+    <key>ru</key>
+    <value>https://github.com/shcherbakov-vadim</value>
+  </vendorInformationAddress>
+  <configurationInformationAddress>
+    <key>ru</key>
+    <value>https://github.com/shcherbakov-vadim/settings-registry</value>
+  </configurationInformationAddress>
+  <compatibilityMode>8.3.14</compatibilityMode>
+  <languages uuid="0baccfef-711c-4488-97e3-bb343c7db819">
+    <name>Русский</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:LanguageExtension">
+      <languageCode>Checked</languageCode>
+    </extension>
+    <languageCode>ru</languageCode>
+  </languages>
+  <sessionParameters>SessionParameter.МОД_АдресМакетаНастроек</sessionParameters>
+  <roles>Role.МОД_ОсновнаяРоль</roles>
+  <catalogs>Catalog.МОД_РеестрНастроек</catalogs>
+  <dataProcessors>DataProcessor.МОД_МодификацияРеестраНастроек</dataProcessors>
+</mdclass:Configuration>

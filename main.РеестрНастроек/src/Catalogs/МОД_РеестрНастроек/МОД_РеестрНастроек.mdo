@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="8cccc4e7-e565-42ba-838f-d5ab50f37e20">
+  <producedTypes>
+    <objectType typeId="bfa9883a-d696-4d07-a880-50473c0b098d" valueTypeId="672ccfe0-6417-42f3-b0ee-e41ce46129ce"/>
+    <refType typeId="9dcefc06-95f4-484a-9c25-e22320c6cca5" valueTypeId="d3591c09-b312-4cff-b241-3c036ffe5382"/>
+    <selectionType typeId="171f7552-fc57-4ff7-b025-6069db23b0a3" valueTypeId="f7ca8504-23d1-4270-b266-bf02479a0251"/>
+    <listType typeId="9c46b7dc-bfa4-4b45-aec3-f3cbb452857c" valueTypeId="f286ec4b-066c-4216-af7a-46a4c6bde7e7"/>
+    <managerType typeId="0386af4a-9405-4bd3-9f7b-a85c5a2d7ba3" valueTypeId="27c0cd11-7dd3-41ee-b2c8-050558e44fac"/>
+  </producedTypes>
+  <name>МОД_РеестрНастроек</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:CatalogExtension">
+    <managerModule>Extended</managerModule>
+  </extension>
+</mdclass:Catalog>

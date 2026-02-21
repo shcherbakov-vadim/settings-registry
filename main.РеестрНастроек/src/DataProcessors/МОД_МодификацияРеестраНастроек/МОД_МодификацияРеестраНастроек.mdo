@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="18e7389c-e2bb-4629-8b64-91306d3e07c1">
+  <producedTypes>
+    <objectType typeId="7bd641a8-b68a-4c21-999c-ba561d2e0c78" valueTypeId="e3642571-6f6f-4980-850b-bff93fa93db6"/>
+    <managerType typeId="83eec3fa-86fc-4411-8f01-552ba9dd5228" valueTypeId="6ab36a73-7246-4b77-bd3e-9a7f9f157c61"/>
+  </producedTypes>
+  <name>МОД_МодификацияРеестраНастроек</name>
+  <synonym>
+    <key>ru</key>
+    <value>Редактор реестра настроек</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.МОД_МодификацияРеестраНастроек.Form.Форма</defaultForm>
+  <forms uuid="006ee26e-147f-490e-9341-58c720333a48">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма</value>
+    </synonym>
+    <usePurposes>PersonalComputer</usePurposes>
+    <usePurposes>MobileDevice</usePurposes>
+  </forms>
+  <commands uuid="20f602e3-8b67-4047-9bd4-437d8d8e9473">
+    <name>МодификацияРеестраНастроек</name>
+    <synonym>
+      <key>ru</key>
+      <value>Модификация реестра настроек</value>
+    </synonym>
+    <group>NavigationPanelOrdinary</group>
+    <commandParameterType/>
+    <representation>Auto</representation>
+  </commands>
+</mdclass:DataProcessor>
