@@ -7,7 +7,7 @@
   <name>МОД_МодификацияРеестраНастроек</name>
   <synonym>
     <key>ru</key>
-    <value>Редактор реестра настроек</value>
+    <value>Модификация реестра настроек</value>
   </synonym>
   <useStandardCommands>true</useStandardCommands>
   <defaultForm>DataProcessor.МОД_МодификацияРеестраНастроек.Form.Форма</defaultForm>
@@ -26,8 +26,7 @@
       <key>ru</key>
       <value>Модификация реестра настроек</value>
     </synonym>
-    <group>NavigationPanelOrdinary</group>
-    <commandParameterType/>
+    <group>NavigationPanelImportant</group>
     <representation>Auto</representation>
   </commands>
 </mdclass:DataProcessor>
