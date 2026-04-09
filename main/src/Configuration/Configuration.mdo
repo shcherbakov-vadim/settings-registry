@@ -46,6 +46,7 @@
   <commonTemplates>CommonTemplate._ДемоРеестрНастроек</commonTemplates>
   <commonModules>CommonModule.МОД_ОбщегоНазначения</commonModules>
   <commonModules>CommonModule.МОД_ОбщегоНазначенияКлиентСервер</commonModules>
+  <commonModules>CommonModule.МОД_ОбщегоНазначенияПовтИспНаВызов</commonModules>
   <catalogs>Catalog._ДемоСправочник1</catalogs>
   <catalogs>Catalog.МОД_РеестрНастроек</catalogs>
 </mdclass:Configuration>

@@ -3,7 +3,7 @@
   <name>МОД_ОбщегоНазначенияКлиентСервер</name>
   <synonym>
     <key>ru</key>
-    <value>Общего назначения клиент сервер</value>
+    <value>МОД Общего назначения клиент сервер</value>
   </synonym>
   <clientManagedApplication>true</clientManagedApplication>
   <server>true</server>

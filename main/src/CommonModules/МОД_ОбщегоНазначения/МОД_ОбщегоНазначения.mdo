@@ -3,7 +3,9 @@
   <name>МОД_ОбщегоНазначения</name>
   <synonym>
     <key>ru</key>
-    <value>Общего назначения</value>
+    <value>МОД Общего назначения</value>
   </synonym>
   <server>true</server>
+  <externalConnection>true</externalConnection>
+  <clientOrdinaryApplication>true</clientOrdinaryApplication>
 </mdclass:CommonModule>
